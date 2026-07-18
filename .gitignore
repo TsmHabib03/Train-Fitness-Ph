@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dashboard (preserved PHP app) — runtime & secrets
+dashboard/vendor/
+dashboard/.env
+dashboard/.env.production
+dashboard/.env.docker
+dashboard/storage/logs/
+dashboard/storage/sessions/
+
+# Member photos are personal data — never commit
+dashboard/public/uploads/checkin_photos/*
+dashboard/public/uploads/member_photos/*
+!dashboard/public/uploads/**/.gitkeep
+
+# Node (if tooling is ever added)
+node_modules/
